@@ -1,2 +1,3 @@
-# modern-ml-project-1vpk
-Automated issue comment bot repository
+# Modern Ml Project 1Vpk
+
+Automated issue comment bot repository.
